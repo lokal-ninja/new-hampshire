@@ -1,6 +1,6 @@
 ---
 title: Colebrook
 url: /colebrook/
-latitude: 44.894
-longitude: -71.497
+latitude: 44.893
+longitude: -71.498
 ---
